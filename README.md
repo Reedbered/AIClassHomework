@@ -1,0 +1,1 @@
+本实验旨在完整复现国际期刊论文《Modeling Red Wine Quality Based on Physicochemical Tests: A Data Mining Approach》中的核心数据挖掘与多分类流程 。基于UCI红葡萄酒理化指标数据集，本研究依次完成了数据清洗、异常值剔除、特征标准化及标签离散化等预处理工作 。实验构建了随机森林（Random Forest）、朴素贝叶斯（Naive Bayes）以及基于多项逻辑回归实现的广义线性模型（GLM） 。通过网格搜索（GridSearchCV）配合5折交叉验证进行了超参数寻优，并采用准确率、精确率、召回率及F1分数等多维指标对模型进行综合评估 。实验结果验证了原论文的核心结论：在红葡萄酒理化指标与品质关联性建模中，GLM模型的分类准确率最高，随机森林次之，朴素贝叶斯表现最弱 。
